@@ -7,13 +7,15 @@ export default function App() {
   const path = usePath();
 
   return (
-    <>
-      <header>
-        <Link to="/">Adam Damou</Link>
+    <div className="mx-auto max-w-xl px-5 pt-10 pb-24 text-base/relaxed text-fg">
+      <header className="mb-10 flex items-baseline justify-between">
+        <Link to="/" className="font-semibold">
+          Adam Damou
+        </Link>
         <ThemeToggle />
       </header>
       <main>{renderPage(path)}</main>
-    </>
+    </div>
   );
 }
 
@@ -25,7 +27,11 @@ function renderPage(path: string) {
 
   return (
     <p>
-      Nothing here. <Link to="/">Go home</Link>.
+      Nothing here.{" "}
+      <Link to="/" className="underline decoration-muted underline-offset-2">
+        Go home
+      </Link>
+      .
     </p>
   );
 }

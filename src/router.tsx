@@ -21,7 +21,15 @@ export function navigate(to: string) {
 }
 
 /** Internal link: same-tab clicks are handled in JS, everything else stays a normal <a>. */
-export function Link({ to, children }: { to: string; children: ReactNode }) {
+export function Link({
+  to,
+  className,
+  children,
+}: {
+  to: string;
+  className?: string;
+  children: ReactNode;
+}) {
   function handleClick(event: MouseEvent<HTMLAnchorElement>) {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
     event.preventDefault();
@@ -29,7 +37,7 @@ export function Link({ to, children }: { to: string; children: ReactNode }) {
   }
 
   return (
-    <a href={to} onClick={handleClick}>
+    <a href={to} className={className} onClick={handleClick}>
       {children}
     </a>
   );

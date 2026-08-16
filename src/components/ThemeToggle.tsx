@@ -1,20 +1,21 @@
 import { useEffect, useState } from "react";
-
-type Theme = "light" | "dark";
+import { initialTheme, saveTheme } from "../theme";
 
 export default function ThemeToggle() {
-  // index.html already set this attribute, so we start from whatever it chose.
-  const [theme, setTheme] = useState<Theme>(
-    () => (document.documentElement.dataset.theme as Theme) ?? "light",
-  );
+  const [theme, setTheme] = useState(initialTheme);
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
-    localStorage.setItem("theme", theme);
   }, [theme]);
 
+  function toggle() {
+    const next = theme === "dark" ? "light" : "dark";
+    setTheme(next);
+    saveTheme(next);
+  }
+
   return (
-    <button onClick={() => setTheme(theme === "dark" ? "light" : "dark")}>
+    <button onClick={toggle} className="cursor-pointer text-sm text-muted hover:text-fg">
       {theme === "dark" ? "light" : "dark"}
     </button>
   );

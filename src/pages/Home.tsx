@@ -12,21 +12,27 @@ export default function Home() {
     <>
       <p>{site.bio}</p>
 
-      <h2>Writing</h2>
+      <h2 className="mt-10 mb-3 text-muted">Writing</h2>
       <ul>
         {posts.map((post) => (
-          <li key={post.slug}>
-            <Link to={`/posts/${post.slug}`}>{post.title}</Link>
-            <span className="date">{formatDate(post.date)}</span>
+          <li key={post.slug} className="py-1.5">
+            <Link to={`/posts/${post.slug}`} className="underline decoration-muted underline-offset-2">
+              {post.title}
+            </Link>
+            <span className="ml-2 text-[0.8125rem] whitespace-nowrap text-muted">
+              {formatDate(post.date)}
+            </span>
           </li>
         ))}
       </ul>
 
-      <h2>Elsewhere</h2>
+      <h2 className="mt-10 mb-3 text-muted">Elsewhere</h2>
       <ul>
         {site.links.map((link) => (
-          <li key={link.href}>
-            <a href={link.href}>{link.label}</a>
+          <li key={link.href} className="py-1.5">
+            <a href={link.href} className="underline decoration-muted underline-offset-2">
+              {link.label}
+            </a>
           </li>
         ))}
       </ul>
