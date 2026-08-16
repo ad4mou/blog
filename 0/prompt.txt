@@ -1,0 +1,30 @@
+Bought the domain ad4mou.com How do I deploy this website to it?
+
+---
+
+why do we need vercel? what's it do?
+
+---
+
+I'm gonna need a small backend in the future, I'll want an admin space where I can upload my posts, and I'll want those to be gitignored
+
+---
+
+I'm gonna need a small backend in the future, I'll want an admin space where I can upload my posts, and I'll want those to be gitignored. can vercel support that?
+
+---
+
+because the repo is public
+
+---
+
+I see the point but even just for practice, and for coding a text editor in web and admin auth setup. just for that I'd want the db
+
+---
+
+Don't do it now, just can vercel support that? I mean for free
+
+---
+
+Make the links appear at the bottom like here
+add something called Gaussienne<gaussienne.com> and something called betterself<bettermyself.app>

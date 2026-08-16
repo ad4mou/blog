@@ -1,0 +1,70 @@
+{
+  "cli_version": "0.10.0",
+  "checkpoint_id": "01M05C26ZND6PCWVTHJK2K3FVD",
+  "session_id": "4e9eab03-bc04-4631-8324-be05087b320a",
+  "strategy": "manual-commit",
+  "created_at": "2026-08-16T13:27:03.171663Z",
+  "branch": "main",
+  "checkpoints_count": 7,
+  "save_step_count": 1,
+  "files_touched": [
+    "src/App.tsx",
+    "src/pages/Home.tsx",
+    "src/site.ts"
+  ],
+  "agent": "Cursor",
+  "model": "claude-opus-5-thinking-medium",
+  "turn_id": "34f020da5530",
+  "compact_transcript_start": 0,
+  "token_usage": {
+    "input_tokens": 20,
+    "cache_creation_tokens": 180217,
+    "cache_read_tokens": 1607017,
+    "output_tokens": 2797,
+    "api_call_count": 1
+  },
+  "session_metrics": {
+    "turn_count": 7
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-08-16T13:27:03.150147Z",
+    "agent_lines": 15,
+    "agent_removed": 14,
+    "human_added": 0,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 15,
+    "total_lines_changed": 29,
+    "agent_percentage": 100,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 1,
+      "user_lines_added": 1669,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".cursor/hooks.json": 40,
+        ".cursor/rules/ask-questions-in-chat.mdc": 24,
+        ".cursor/rules/be-concise.mdc": 30,
+        ".cursor/rules/manager-delegates-to-subagents.mdc": 37,
+        ".cursor/rules/pr-description-style.mdc": 36,
+        ".cursor/rules/provide-test-commands.mdc": 17,
+        ".cursor/rules/user-runs-git.mdc": 47,
+        ".cursor/skills/langfuse/SKILL.md": 142,
+        ".cursor/skills/langfuse/references/ci-cd.md": 40,
+        ".cursor/skills/langfuse/references/cli.md": 60,
+        ".cursor/skills/langfuse/references/error-analysis.md": 87,
+        ".cursor/skills/langfuse/references/instrumentation.md": 138,
+        ".cursor/skills/langfuse/references/judge-calibration.md": 301,
+        ".cursor/skills/langfuse/references/prompt-migration.md": 246,
+        ".cursor/skills/langfuse/references/sdk-upgrade.md": 191,
+        ".cursor/skills/langfuse/references/skill-feedback.md": 58,
+        ".cursor/skills/langfuse/references/user-feedback.md": 93,
+        ".cursor/skills/pr-dep-graph/SKILL.md": 82
+      }
+    }
+  ]
+}
