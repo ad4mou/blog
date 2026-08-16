@@ -8,7 +8,7 @@ export default function App() {
   const path = usePath();
 
   return (
-    <div className="mx-auto max-w-xl px-5 pt-10 pb-24 text-base/relaxed text-fg">
+    <div className="mx-auto flex min-h-dvh max-w-xl flex-col px-5 py-10 text-base/relaxed text-fg">
       <header className="mb-10 flex items-baseline justify-between">
         <Link to="/" className="font-semibold">
           Adam Damou
@@ -17,7 +17,7 @@ export default function App() {
       </header>
       <main>{renderPage(path)}</main>
 
-      <footer className="mt-24 flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm text-muted">
+      <footer className="mt-auto flex flex-wrap items-baseline gap-x-4 gap-y-1 pt-24 text-sm text-muted">
         <span aria-hidden="true">&gt;</span>
         {site.links.map((link) => (
           <a key={link.href} href={link.href} className="hover:text-fg">
