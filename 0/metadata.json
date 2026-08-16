@@ -1,0 +1,13 @@
+{
+  "cli_version": "0.10.0",
+  "checkpoint_id": "6887680577ec",
+  "session_id": "4e9eab03-bc04-4631-8324-be05087b320a",
+  "strategy": "import",
+  "created_at": "2026-08-16T10:40:07.72881414Z",
+  "checkpoints_count": 1,
+  "files_touched": null,
+  "agent": "Cursor",
+  "model": "",
+  "compact_transcript_start": 0,
+  "kind": "imported"
+}

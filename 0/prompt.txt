@@ -1,0 +1,9 @@
+<timestamp>Sunday, Aug 16, 2026, 12:35 PM (UTC+2)</timestamp>
+
+Inside @damou.co/  you will find my previous personal website. This is what I did two months ago when I was really hyped by AI's abilities, and it just took me one day to build something that looked really cool. It does look really cool.
+
+But now I started studying React, so I understand much better how it's structured. I want to slowly but surely build a personal website where I understand the whole code, which would make it much more valuable. I really started liking the most minimalist and bad-looking websites, not because they're bad-looking, but because they don't use much of the fancy stuff that we now have available. I'm thinking of Y Combinator's Hacker News or a lot of little blogs that I found. I want to go for this vibe in a very simple, minimalist way. 
+
+When it comes to the content, you can just go inside the folder @damou.co/ . Inside it, you can find content folders where I have a few posts, and there's also the link to my YouTube channel and my usernames of all my platforms. You can fetch those so you have content for the website.
+
+As for the structure, I want to use TypeScript and React. Let's do the most basic, basic thing we can do. Okay? No fancy style—just light and dark mode, a list of posts, then a few links to my other platforms. That's it.
