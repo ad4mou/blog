@@ -1,0 +1,38 @@
+{
+  "cli_version": "0.10.0",
+  "checkpoint_id": "01M05B008BS1Z1XTBFXS7B5VYX",
+  "strategy": "manual-commit",
+  "branch": "main",
+  "checkpoints_count": 8,
+  "files_touched": [
+    "index.html",
+    "package-lock.json",
+    "package.json",
+    "src/App.tsx",
+    "src/components/ThemeToggle.tsx",
+    "src/main.tsx",
+    "src/pages/Home.tsx",
+    "src/pages/PostPage.tsx",
+    "src/router.tsx",
+    "src/styles.css",
+    "src/theme.ts",
+    "tsconfig.json",
+    "vite.config.ts"
+  ],
+  "sessions": [
+    {
+      "metadata": "/0/metadata.json",
+      "transcript": "/0/full.jsonl",
+      "compact_transcript": "/0/transcript.jsonl",
+      "content_hash": "/0/content_hash.txt",
+      "prompt": "/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 94,
+    "cache_creation_tokens": 144301,
+    "cache_read_tokens": 5390871,
+    "output_tokens": 27780,
+    "api_call_count": 5
+  }
+}

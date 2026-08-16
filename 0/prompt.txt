@@ -1,0 +1,29 @@
+Why is the main page in HTML?
+
+---
+
+how does it work in Node?
+
+---
+
+well damou.co had no html file, why?
+
+---
+
+well write that file in ts too
+
+---
+
+well you haven't have you?
+
+---
+
+I think we should use tailwind instead of .css files
+
+---
+
+we should make an npm run dev command that runs backend and frontend
+
+---
+
+how is it that using tailwind requires more code than not?
