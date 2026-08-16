@@ -2,6 +2,7 @@ import ThemeToggle from "./components/ThemeToggle";
 import Home from "./pages/Home";
 import PostPage from "./pages/PostPage";
 import { Link, usePath } from "./router";
+import { site } from "./site";
 
 export default function App() {
   const path = usePath();
@@ -15,6 +16,15 @@ export default function App() {
         <ThemeToggle />
       </header>
       <main>{renderPage(path)}</main>
+
+      <footer className="mt-24 flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm text-muted">
+        <span aria-hidden="true">&gt;</span>
+        {site.links.map((link) => (
+          <a key={link.href} href={link.href} className="hover:text-fg">
+            {link.label}
+          </a>
+        ))}
+      </footer>
     </div>
   );
 }

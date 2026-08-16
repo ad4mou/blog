@@ -25,17 +25,6 @@ export default function Home() {
           </li>
         ))}
       </ul>
-
-      <h2 className="mt-10 mb-3 text-muted">Elsewhere</h2>
-      <ul>
-        {site.links.map((link) => (
-          <li key={link.href} className="py-1.5">
-            <a href={link.href} className="underline decoration-muted underline-offset-2">
-              {link.label}
-            </a>
-          </li>
-        ))}
-      </ul>
     </>
   );
 }
