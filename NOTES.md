@@ -1,7 +1,6 @@
-# damou.co
+# ad4mou.com
 
 My personal site. React + TypeScript on Vite, no UI libraries, no CSS framework.
-The point is that I can read and explain every file in here.
 
 ## Running it
 

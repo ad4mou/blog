@@ -9,7 +9,7 @@ export default function App() {
   return (
     <>
       <header>
-        <Link to="/">adam mou</Link>
+        <Link to="/">Adam Damou</Link>
         <ThemeToggle />
       </header>
       <main>{renderPage(path)}</main>

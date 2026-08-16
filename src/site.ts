@@ -1,5 +1,5 @@
 export const site = {
-  name: "Adam Mou",
+  name: "ad4mou",
   bio: "CS student at EPFL, heading to Imperial College London. I build apps and tools, mostly around self improvement and AI, and write about what I learn.",
   links: [
     { label: "YouTube", href: "https://youtube.com/@ad4mou" },
