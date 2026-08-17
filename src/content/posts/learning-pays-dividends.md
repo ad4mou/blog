@@ -36,7 +36,7 @@ The main thing I disliked was in fact the way the courses were taught.
 
 ---
 
-Just after my exams, I started an internship as software engineering.
+Just after my exams, I started an internship as software engineer.
 
 
 How surprised I was when on day 1, I encountered dozens of concepts I had literally studied in class this year. 
