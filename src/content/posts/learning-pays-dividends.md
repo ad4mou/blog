@@ -18,7 +18,7 @@ All the while skipping classes.
 
 ---
 
-When the revision period came, I was, unsurprisingly,  pissed.
+When the revision period came, I was, unsurprisingly, pissed.
 
 Pissed at having to study twice as hard courses that bored me.
 
@@ -44,13 +44,13 @@ Just after my exams, I started an internship as a software engineer at an early-
 
 How surprised I was when on day 1, I encountered dozens of concepts I had literally studied in class this year. 
 
-The product I was working on showed many logs where I could I see all the concepts of web development we'd seen in our Computer Systems course: HTTP GET, OK, POST, IP addresses, port numbers, everything reminded me of that course.
+The product I was working on showed many logs where I could see all the concepts of web development we'd seen in our Computer Systems course: HTTP GET, OK, POST, IP addresses, port numbers, everything reminded me of that course.
 
 The product is coded with [Typescript](https://www.typescriptlang.org) and the [React Library](https://react.dev). I had never used both before.
 
 So I started studying a [React](https://react.dev) course on the weekend since I found out 99% of startups use it these days.
 
-How unexpected to see the course talk a lot about higher-order functions, lambdas, destructuring through pattern matching and the classic map, reduce and concat functions. All concepts of functionnal programming I had learned in the same Software construction course.
+How unexpected to see the course talk a lot about higher-order functions, lambdas, destructuring through pattern matching and the classic map, reduce and concat functions. All concepts of functional programming I had learned in the same Software construction course.
 
 
 And of course since I studied those courses, I could understand how our product works, and get through this [React](https://react.dev) course much faster!
@@ -77,6 +77,6 @@ This requires patience and trust.
 That's the hardest thing, accepting that you need to do something boring, which'll bear fruits someday, and you don't even know when.
 
 
-The good thing is that learning compounds, and living this way for a few years will make you ten times better than those who never really learn and just focus on doing what they have to without stopping to study it.
+So if you're bored in a lecture right now, wondering when you'll ever use this: you will. You just don't get to know when.
 
 
