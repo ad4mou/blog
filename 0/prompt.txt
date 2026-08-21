@@ -1,0 +1,39 @@
+I want to add a page to my website called "Quotes." It should be accessible pretty easily from the main page, and inside, I will manually just add my favorite quotes. I want to have a place where they're stored, and I think if it's in a website, it's easier to access and to maintain properly because it's visible to everybody. I want to do that.
+
+I wonder if there's some kind of API, for example, if it's in XLinks, can it fetch the content and the author and display it well? I'm guessing not.
+
+---
+
+yeah I'll see a post I like, go on my terminal do a command and give it a link, I then want the content and author and an href to see post in X in my website, something very plain and simple
+
+Ideally that works in other places too potentially, or can be filled by hand
+
+---
+
+light or dark toggle should go at bottom right aligned.
+
+at top right aligned will be writing - quotes - about, leave about empty for now. make ad4mou.com arrive on writing selected for now
+
+---
+
+I prefer header to be Adam for now
+ @src/pages/About.tsx:1-30  finish about, I added the content
+
+---
+
+Just wondering about main page
+
+---
+
+Let's make it a feed, it takes latest quotes or posts and show them, max only to fill the page
+
+---
+
+1. Yes
+2. newly first strict
+3. no need, keep their look of their own page for now
+
+---
+
+great, change spacing a bit, don't show quote author in feed. Actually unify layout in main page so that quote appears in a quote UI a bit, and max 3 lines per quote
+then for article make headline show as really a headline hyperlink to an article, like Writing
