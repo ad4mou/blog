@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "quote": "node scripts/quote.mjs"
   },
   "dependencies": {
     "marked": "^18.0.9",

@@ -3,16 +3,14 @@ import { formatDate, posts } from "../posts";
 import { Link } from "../router";
 import { site } from "../site";
 
-export default function Home() {
+export default function Writing() {
   useEffect(() => {
-    document.title = site.name;
+    document.title = `Writing · ${site.name}`;
   }, []);
 
   return (
     <>
-      <p>{site.bio}</p>
-
-      <h2 className="mt-10 mb-3 text-muted">Writing</h2>
+      <h1 className="text-xl font-semibold">Writing</h1>
       <ul>
         {posts.map((post) => (
           <li key={post.slug} className="py-1.5">
