@@ -14,7 +14,7 @@ export default function About() {
           My name is Adam, I'm 20 and I'm French.
         </p>
         <p>
-          I was born in Paris and lived in France, Algeria, Angola, Qatar and Switzerland.
+          I was born in Paris and lived in France, Algeria, Angola, Qatar, Switzerland and England.
         </p>
         <p>
           I'm currently studying at Imperial College on an academic exchange from EPFL.
