@@ -18,9 +18,10 @@ export default function App() {
 
   return (
     <div className="mx-auto flex min-h-dvh max-w-xl flex-col px-5 py-10 text-base/relaxed text-fg">
-      <header className="mb-10 flex items-baseline justify-between">
-        <Link to="/" className="font-semibold">
-          Adam
+      <header className="mb-10 flex items-center justify-between">
+        <Link to="/" aria-label="Home" className="shrink-0">
+          <img src="/favicon.png" alt="" width={38} height={38} className="logo-light size-[38px] rounded-lg" />
+          <img src="/favicon-dark.png" alt="" width={38} height={38} className="logo-dark size-[38px] rounded-lg" />
         </Link>
         <nav className="flex items-baseline gap-x-4 text-sm">
           {nav.map((item) => (

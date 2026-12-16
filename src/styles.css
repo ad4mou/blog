@@ -31,6 +31,30 @@
   }
 }
 
+/* Header logo: white-background version in light mode, inverted one in dark mode.
+   Follows the toggle when it's been used, otherwise the system setting. */
+.logo-dark {
+  display: none;
+}
+
+:root[data-theme="dark"] .logo-light {
+  display: none;
+}
+
+:root[data-theme="dark"] .logo-dark {
+  display: block;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .logo-light {
+    display: none;
+  }
+
+  :root:not([data-theme="light"]) .logo-dark {
+    display: block;
+  }
+}
+
 /* Post bodies are HTML built by marked, so there are no elements to hang utility
    classes on. These rules style that output. Everything else uses utilities. */
 @layer components {
