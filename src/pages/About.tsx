@@ -11,13 +11,13 @@ export default function About() {
       <h1 className="text-xl font-semibold">About</h1>
       <div className="mt-6 space-y-4">
         <p>
-          My name is Adam, I'm 19 and I'm French.
+          My name is Adam, I'm 20 and I'm French.
         </p>
         <p>
           I was born in Paris and lived in France, Algeria, Angola, Qatar and Switzerland.
         </p>
         <p>
-          I'm currently studying Computer Science at EPFL and heading to Imperial College London in September.
+          I'm currently studying at Imperial College on an academic exchange from EPFL.
         </p>
         <p>
           I like building things. Apps, tools, ideas. Mostly around self improvement and AI.

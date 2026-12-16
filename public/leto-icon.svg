@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">Leto app icon</title>
+  <rect width="1024" height="1024" rx="120" fill="#000000"/>
+  <path fill="#F4E4A6" d="M326 294h88c16.6 0 30 13.4 30 30v344c0 16.6-13.4 30-30 30h-88c-16.6 0-30-13.4-30-30V324c0-16.6 13.4-30 30-30Z"/>
+  <path fill="#F4E4A6" fill-rule="evenodd" d="M444 700c0-72 56-128 128-128h8c15.5 0 28 12.5 28 28v8c0 72-56 128-128 128h-8c-15.5 0-28-12.5-28-28v-8Zm58 8c0 12.2 9.8 22 22 22h2c45.3 0 82-36.7 82-82v-2c0-12.2-9.8-22-22-22h-2c-45.3 0-82 36.7-82 82v2Z" clip-rule="evenodd"/>
+</svg>

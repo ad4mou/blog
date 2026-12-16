@@ -38,7 +38,6 @@ export default function App() {
           ))}
         </nav>
       </header>
-      <h3 className="text-lg font-semibold">Latest</h3>
       <br/>
       <main>{renderPage(path)}</main>
 
