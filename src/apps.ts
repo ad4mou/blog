@@ -38,7 +38,7 @@ export const apps: AppMeta[] = [
     name: "Sift",
     tagline: "A keyboard-first email client that sorts every inbox you have with Claude.",
     icon: "/apps/sift-icon.webp",
-    shot: null,
+    shot: "/apps/sift-shot.webp",
     dmg: "https://github.com/ad4mou/sift/releases/latest/download/Sift.dmg",
     minMacOS: "15",
     chips: "Apple Silicon & Intel",

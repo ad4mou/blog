@@ -16,15 +16,6 @@ export default function Sift() {
           like using Claude Code yourself, and it counts towards your Claude usage.
         </Callout>
       }
-      screenshot={
-        <div className="mt-10 flex aspect-[16/10] w-full items-center justify-center rounded-lg border border-dashed border-rule text-center text-sm text-muted">
-          <span>
-            Screenshot coming soon.
-            <br />
-            (Real inboxes stay private — I'll add a shot of the demo mailbox.)
-          </span>
-        </div>
-      }
       permissions={
         <ol className="list-decimal space-y-2 pl-5 text-sm text-muted">
           <li>
