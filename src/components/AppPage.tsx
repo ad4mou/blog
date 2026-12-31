@@ -1,5 +1,5 @@
 import { useEffect, type ReactNode } from "react";
-import { apps, type AppMeta } from "../apps";
+import type { AppMeta } from "../apps";
 import { posts } from "../posts";
 import { Link } from "../router";
 import { site } from "../site";
@@ -45,7 +45,6 @@ export default function AppPage({
     document.title = `${app.name} · ${site.name}`;
   }, [app.name]);
 
-  const others = apps.filter((a) => a.slug !== app.slug);
   const file = app.dmg.split("/").pop();
   const recentPosts = posts.slice(0, 3);
 
@@ -118,13 +117,10 @@ export default function AppPage({
         </a>
         <CopyLink />
       </div>
-      <div className="mt-3 flex flex-wrap items-baseline gap-x-4 gap-y-1 text-sm text-muted">
-        <span aria-hidden="true">My other apps:</span>
-        {others.map((a) => (
-          <Link key={a.slug} to={`/${a.slug}`} className="hover:text-fg">
-            {a.name}
-          </Link>
-        ))}
+      <div className="mt-3 text-sm">
+        <Link to="/apps" className="text-muted transition-colors hover:text-fg">
+          See other apps →
+        </Link>
       </div>
       {extraSmallPrint && <div className="mt-6 text-[0.8125rem] text-muted">{extraSmallPrint}</div>}
 

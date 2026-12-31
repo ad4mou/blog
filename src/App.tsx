@@ -1,5 +1,4 @@
 import ThemeToggle from "./components/ThemeToggle";
-import { apps } from "./apps";
 import About from "./pages/About";
 import Apps from "./pages/Apps";
 import Feed from "./pages/Feed";
@@ -15,7 +14,6 @@ import { Link, usePath } from "./router";
 import { site } from "./site";
 
 const nav = [
-  { label: "apps", to: "/apps" },
   { label: "writing", to: "/writing" },
   { label: "quotes", to: "/quotes" },
   { label: "about", to: "/about" },
@@ -74,8 +72,6 @@ export default function App() {
 
 function isActiveNavItem(to: string, path: string) {
   if (to === "/writing" && /^\/posts\/[^/]+\/?$/.test(path)) return true;
-  // The four app pages live at the top level (/flow, /sift…); highlight "apps" on them.
-  if (to === "/apps" && apps.some((a) => path === `/${a.slug}` || path === `/${a.slug}/`)) return true;
 
   return path === to || path === `${to}/`;
 }
